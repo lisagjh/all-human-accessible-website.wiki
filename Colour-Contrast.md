@@ -20,4 +20,5 @@ Dit level is gewoonlijk voor delen van websites die voor een specifieke doelgroe
 
 
 Zoals op deze afbeelding te zien is, is het contrast tussen rood en wit niet groot genoeg. Het slaagt wel bij AA voor grote tekst en contrast van niet-tekstuele content, maar niet voor de normale tekst. 
+
 Een eventuele oplossing zou kunnen zijn om andere kleuren van [de OBA styleguide](https://github.com/fdnd-agency/oba/blob/main/OBA%20Styleguide%202019.pdf) te gebruiken, of om de rode kleur wat donkerder te maken. 
