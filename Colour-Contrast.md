@@ -15,8 +15,11 @@ Dit level is verplicht voor de overheid en verschillende publieke websites.
 Dit level is gewoonlijk voor delen van websites die voor een specifieke doelgroep zijn. 
 
 
+***
+
 
 <img width="1470" alt="Scherm­afbeelding 2023-10-18 om 10 45 32" src="https://github.com/lisagjh/all-human-accessible-website/assets/131701505/128556c7-aa15-4bf6-85a0-341385944170">
+
 
 
 Zoals op deze afbeelding te zien is, is het contrast tussen rood en wit niet groot genoeg. Het slaagt wel bij AA voor grote tekst en contrast van niet-tekstuele content, maar niet voor de normale tekst. 
