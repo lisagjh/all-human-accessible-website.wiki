@@ -8,4 +8,5 @@ Welkom op de all-human-accessible-website wiki!
 5. [Integreren](https://github.com/lisagjh/all-human-accessible-website/wiki/5.-Integreren)
 
 ### Andere: 
+* [Sprint Review | 2 november 📅 ](https://github.com/lisagjh/all-human-accessible-website/wiki/Sprint-Review-%7C-2-november-%F0%9F%93%85)
 * [Colour Contrast](https://github.com/lisagjh/all-human-accessible-website/wiki/Colour-Contrast)
